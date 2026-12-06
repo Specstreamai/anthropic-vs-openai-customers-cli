@@ -1,0 +1,51 @@
+company_name,domain,adoption_status,domain_authority,country,hiring_status,source_url
+GitHub,github.com,Uses Both,85,United States,Not hiring,https://docs.github.com/en/site-policy/privacy-policies/github-subprocessors
+Cloudflare,cloudflare.com,Uses Both,79,Global,Not hiring,https://www.cloudflare.com/gdpr/subprocessors/cloudflare-services/
+Zendesk,zendesk.com,Uses Anthropic only,77,United States,Hiring (7 open roles),https://support.zendesk.com/hc/en-us/articles/4408883061530-Sub-processor-Policy
+Box,box.com,Uses Both,75,United States,Hiring (6 open roles),https://web.mktg.box.com/en-ca/legal/subprocessors
+Mailchimp,mailchimp.com,Uses OpenAI only,74,United States,Not hiring,https://mailchimp.com/legal/subprocessors/
+SurveyMonkey,surveymonkey.com,Uses Both,74,United States,Not hiring,https://de.surveymonkey.com/mp/legal/subprocessor-list/
+Typeform,typeform.com,Uses OpenAI only,73,Spain,Not hiring,https://trust.typeform.com/subprocessors
+Qualtrics,qualtrics.com,Uses OpenAI only,72,United States,Hiring (10 open roles),https://www.qualtrics.com/subprocessor-list/
+Jotform,jotform.com,Uses OpenAI only,71,United States,Not hiring,https://www.jotform.com/subprocessors/
+Asana,asana.com,Uses Both,69,United States,Hiring (133 open roles),https://asana.com/it/terms/subprocessors
+Docker,docker.com,Uses Anthropic only,69,United States,Not hiring,https://www.docker.com/trust/privacy/sub-processors/
+Figma,figma.com,Uses OpenAI only,69,United States,Not hiring,https://www.figma.com/sub-processors/
+HackerOne,hackerone.com,Uses Both,69,United States,Not hiring,https://www.hackerone.com/terms/subprocessors
+DomainTools,domaintools.com,Uses Anthropic only,68,United States,Not hiring,https://trust.domaintools.com/subprocessors
+monday.com Legal Portal,monday.com,Uses Anthropic only,68,Global,Not hiring,https://monday.com/l/privacy/sub-processors-subsidiaries-support/
+Redis,redis.io,Uses Both,68,United States,Not hiring,https://redis.io/legal/subprocessors/
+Sprout Social,sproutsocial.com,Uses OpenAI only,68,United States,Not hiring,https://sproutsocial.com/de/legal/subprocessors/
+Zapier,zapier.com,Uses Both,68,United States,Not hiring,https://zapier.com/legal/subprocessors
+AppsFlyer,appsflyer.com,Uses Both,67,United States,Not hiring,https://www.appsflyer.com/legal/subprocessors/
+Gallup.com,gallup.com,Uses Both,67,United States,Not hiring,https://www.gallup.com/329909/sub-processor.aspx
+Twilio,twilio.com,Uses Both,66,United States,Not hiring,https://www.twilio.com/en-us/legal/sub-processors
+Workable,workable.com,Uses OpenAI only,65,Nigeria,Hiring (181 open roles),https://www.workable.com/subprocessors
+Ahrefs,ahrefs.com,Uses Both,65,Singapore,Not hiring,https://ahrefs.com/legal/subprocessors-list
+Cloudinary,cloudinary.com,Uses OpenAI only,65,Global,Not hiring,https://cloudinary.com/trust/subprocessors
+Evernote,evernote.com,Uses OpenAI only,65,Netherlands,Not hiring,https://evernote.com/privacy/vendors
+Perplexity AI,perplexity.ai,Uses Both,65,United States,Not hiring,https://trust.perplexity.ai/subprocessors
+Twilio,segment.com,Uses Both,65,United States,Not hiring,https://www.twilio.com/en-us/legal/sub-processors
+Zoom,zoom.com,Uses Both,65,United States,Not hiring,https://www.zoom.com/en/trust/subprocessors/?cms_guid=false
+Airtable,airtable.com,Uses Both,64,United States,Not hiring,https://www.airtable.com/company/subprocessors
+Branch,branch.io,Uses Anthropic only,64,United States,Not hiring,https://trust.branch.io/subprocessors
+ClickUp,clickup.com,Uses Both,64,United States,Not hiring,https://clickup.com/terms/dpa/subprocessors
+Feedly,feedly.com,Uses Both,64,United States,Not hiring,https://feedly.com/legal/subprocessors
+LangChain,langchain.com,Uses Both,64,United States,Not hiring,https://trust.langchain.com/subprocessors
+BCG Global,bcg.com,Uses Both,63,United States,Hiring (2612 open roles),https://www.bcg.com/about/third-party-sub-processors
+37signals,37signals.com,Uses Both,63,Global,Not hiring,https://37signals.com/policies/privacy/fizzy-subprocessors
+ActiveCampaign,activecampaign.com,Uses OpenAI only,63,Global,Not hiring,https://www.activecampaign.com/legal/subprocessors
+Check Point Software,checkpoint.com,Uses Both,63,United States,Not hiring,https://www.checkpoint.com/sub-processors-list/
+Flipsnack,flipsnack.com,Uses Both,63,United States,Not hiring,https://legal.flipsnack.com/flipsnack-sub-processors
+Intercom,intercom.com,Uses Both,63,United States,Not hiring,https://www.intercom.com/legal/subprocessors-list
+PyPI,pypi.org,Uses Anthropic only,63,Global,Not hiring,https://pypi.org/project/subprocessor/
+Sanity.io,sanity.io,Uses Anthropic only,63,Norway,Not hiring,https://www.sanity.io/legal/third-party-sub-processors
+Databricks,databricks.com,Uses Anthropic only,62,United States,Not hiring,https://www.databricks.com/legal/databricks-subprocessors
+Hemingwayapp,hemingwayapp.com,Uses Both,62,United States,Not hiring,https://hemingwayapp.com/legal/subprocessor-list
+Malwarebytes,malwarebytes.com,Uses OpenAI only,62,Canada,Not hiring,https://www.malwarebytes.com/legal/subprocessors
+Meltwater,meltwater.com,Uses OpenAI only,62,Germany,Not hiring,https://www.meltwater.com/en/privacy/subprocessors
+Crowdin,crowdin.com,Uses Both,61,Estonia,Not hiring,https://support.crowdin.com/sub-processors/
+Datadog,datadoghq.com,Uses Both,61,United States,Not hiring,https://www.datadoghq.com/legal/subprocessors/
+Hackerrank,hackerrank.com,Uses Both,61,Global,Not hiring,https://appetize.hackerrank.com/subprocessors
+Kinsta®,kinsta.com,Uses Anthropic only,61,United States,Not hiring,https://kinsta.com/legal/subprocessors/
+Luma,luma.com,Uses Both,61,United States,Not hiring,https://luma.com/subprocessors
